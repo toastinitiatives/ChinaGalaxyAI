@@ -10,7 +10,7 @@
 - Samsung One UI 9 based on Android 17.
 - ARM64 device.
 - Sufficient free system storage.
-
+- Nomount or hybrid mount installed
 **🤖 AI Usage:** AI-assisted development, module structure, installation scripts, permission configuration, compatibility analysis, and debugging.
 
 **ℹ️ Description:**
